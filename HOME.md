@@ -8,6 +8,8 @@ Latest official schema v2.0:
 
 **[Documentation](https://github.com/altoxml/schema/wiki/documentation)** - Technical documentation, guidance and best practises
 
+**[Reference samples](https://github.com/altoxml/reference_samples) - ALTO XML files with corresponding image files.
+
 **[Software](https://github.com/altoxml/schema/wiki/Software)** - Software for creating, presenting and editing ALTO files
 
 **[Implementers](https://github.com/altoxml/schema/wiki/implementers)** - List of organisations using ALTO in digitised content
