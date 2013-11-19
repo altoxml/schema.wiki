@@ -1,1 +1,0 @@
-**[Element Set](https://github.com/altoxml/schema/wiki/documentation/elementset)
