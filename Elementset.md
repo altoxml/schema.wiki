@@ -1,4 +1,5 @@
-# The ALTO v.2.0 element set
+**[Documentation](https://github.com/altoxml/schema/wiki/documentation)**  
+## The ALTO v.2.0 element set
 This document contains a listing of elements and their related attributes in ALTO version 2.0 with values or value sources where applicable. It is an "outline" of the schema, detailed by:
 
     Root <alto> element
