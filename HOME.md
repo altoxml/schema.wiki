@@ -7,7 +7,6 @@ Latest official schema v2.0:
 * Alternate [https://raw.github.com/altoxml/schema/master/alto-v2.0.xsd](https://raw.github.com/altoxml/schema/master/alto-v2.0.xsd)
 
 **[Documentation](https://github.com/altoxml/schema/wiki/documentation)** - Technical documentation, guidance and best practises  
-* [Element set](https://github.com/altoxml/schema/wiki/elementset)
 
 **[Reference samples](https://github.com/altoxml/reference_samples)** - ALTO XML files with corresponding image files.
 
