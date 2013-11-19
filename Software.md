@@ -1,4 +1,4 @@
-## Open source
+### Open source
 * https://github.com/edsu/alto-words  
     This is a simplistic demonstration of how you can calculate the ratio of dictionary words to all words in a METS Alto OCR XML file.
 * https://github.com/tokee/quack  
