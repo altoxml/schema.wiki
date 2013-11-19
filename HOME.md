@@ -10,7 +10,7 @@ Latest official schema v2.0:
 
 **[Software](https://github.com/altoxml/schema/wiki/Software)** - Software for creating, presenting and editing ALTO files
 
-**[Implementers] - (https://github.com/altoxml/schema/wiki/implementers)** List of organisations using ALTO in digitised content
+**[Implementers](https://github.com/altoxml/schema/wiki/implementers)** - List of organisations using ALTO in digitised content
 
 
 
