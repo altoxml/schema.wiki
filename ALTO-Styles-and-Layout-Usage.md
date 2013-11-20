@@ -1,7 +1,6 @@
 UNDER CONSTRUCTION
 
-TextStyles
-
+**TextStyles**
 Textstyles have no content. The attributes are:
 
     FONTFAMILY
@@ -13,9 +12,8 @@ Textstyles have no content. The attributes are:
     FONTCHARSET
 
 Only FONTFAMILY and FONTSIZE are required.
-↑ Back to top ↑
-Paragraph Styles
 
+**Paragraph Styles**
 Paragraph styles have no content. The attributes are:
 
     ALIGN (Left, Right, Center, Block)
@@ -24,8 +22,7 @@ Paragraph styles have no content. The attributes are:
     LINESPACE [numeric]
     FIRSTLINE [numeric]
 
-↑ Back to top ↑
-Attributes of a Page Element
+**Attributes of a Page Element**
 
     PAGECLASS
     STYLEREFS
@@ -37,30 +34,33 @@ Attributes of a Page Element
     POSITION (Left, Right, Foldout, Single)
     PROCESSING (A link to processing information)
 
-↑ Back to top ↑
-Page Areas
 
+**Page Areas**
 Each page is divided into different areas (TopMargin, LeftMargin, RightMargin, BottomMargin and PrintSpace). The margins may contain text or other objects that are not part of the main body.
 
 The positions are given as HPOS, VPOS, WIDTH and HEIGHT.
-↑ Back to top ↑
-Margins
 
-TopMargin
-    The area between the top line of print and the upper edge of the leaf. It may contain page number or running title.
-InnerMargin
-    That margin of a page adjacent to the binding edge of a book.
-OuterMargin
-    The space between the text and the outer extremity of the leaf of a book. May contain margin notes. 
-BottomMargin
-    The area between the bottom line of letterpress or writing and the bottom edge of the leaf. It may contain a page number, a signature number or a catch word. 
-PrintSpace
-    Rectangle surrounding the printed area of a page. Page number and running title are not part of the print space. 
+**Margins**
+
+TopMargin  
+The area between the top line of print and the upper edge of the leaf. It may contain page number or running title.
+
+InnerMargin  
+That margin of a page adjacent to the binding edge of a book.
+
+OuterMargin  
+The space between the text and the outer extremity of the leaf of a book. May contain margin notes. 
+
+BottomMargin  
+The area between the bottom line of letterpress or writing and the bottom edge of the leaf. It may contain a page number, a signature number or a catch word. 
+
+PrintSpace  
+Rectangle surrounding the printed area of a page. Page number and running title are not part of the print space. 
 
 The position of the margins on a page is illustrated in this picture:
 
 Example of margins on a printed page.
-↑ Back to top ↑
+
 The structure of one of the page area (PageSpace) elements
 
 The page area elements have the attributes:
