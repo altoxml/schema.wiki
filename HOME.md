@@ -1,4 +1,4 @@
-# [Documentation](https://github.com/altoxml/documentation/wiki/documentation)
+# [Documentation](https://github.com/altoxml/documentation/wiki/)
 
 
 
