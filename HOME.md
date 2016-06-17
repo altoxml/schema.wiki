@@ -1,5 +1,4 @@
-![ALTOxml](https://avatars1.githubusercontent.com/u/5970566?v=3&s=60)
-## ALTO XML schema
+## ![ALTOxml](https://avatars1.githubusercontent.com/u/5970566?v=3&s=60)  ALTO XML schema
 This repository contains following the ALTO schema versions - drafts and final released once.
 
 In the [issues](https://github.com/altoxml/schema/issues) all open issues and former discussion about changes on the ALTO standard can be found and tracked.
