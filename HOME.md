@@ -1,8 +1,8 @@
-## ![ALTOxml](https://avatars1.githubusercontent.com/u/5970566?v=3&s=60)  ALTO XML schema
-This repository contains following the ALTO schema versions - drafts and final released once.
+## ![ALTOxml](https://avatars1.githubusercontent.com/u/5970566?v=3&s=60) &nbsp;ALTO XML schema
+This repository contains ALTO schema versions - drafts and final released ones.
 
-In the [issues](https://github.com/altoxml/schema/issues) all open issues and former discussion about changes on the ALTO standard can be found and tracked.
-Feedback, questions and new requirements can be added here.
+In the [issues](https://github.com/altoxml/schema/issues), all open issues and former discussions about changes to the ALTO standard can be found and tracked.
+Feedback, questions and new requirements can be added there.
 
 
 Latest official schema version:  
@@ -13,9 +13,9 @@ Version 3.1
 * [Leave a comment about v3.1 schema] (https://github.com/altoxml/schema/issues/new) - Requires GitHub account  
 
 
-Full overview of all previous schema versions can be found at:
+A full overview of all previous schema versions can be found at:
 [altoxml / documentation / wiki / Versions](https://github.com/altoxml/documentation/wiki/Versions)  
 
-Details about the changes of the version and further documentation you will find in the repository
+Details about the changes of the version and further documentation can be found in the repository
 ["Documentation"](https://github.com/altoxml/documentation/wiki)
 
