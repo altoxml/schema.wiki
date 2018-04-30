@@ -4,8 +4,8 @@ This repository contains ALTO schema versions - drafts and final released ones.
 All open issues and discussions about changes to the ALTO standard can be found and tracked in the [issues](https://github.com/altoxml/schema/issues) repository
 
 Latest official schema version: Version 4.0
-Primary (http://www.loc.gov/standards/alto/v4/alto-4-0.xsd)
-Alternate (https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd)
+[Primary source](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd)
+[Alternate source](https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd)
 
 Summary of changes
 
@@ -20,5 +20,5 @@ Summary of changes
 * Fix for the element Shape. The Shape element can now only be used once within a PageSpace or a TextLine as it was intended.
 
 Details about the changes of the version and further documentation can be found in the repository
-["Documentation"](https://github.com/altoxml/documentation/wiki)
+[documentation](https://github.com/altoxml/documentation/wiki)
 
