@@ -1,13 +1,13 @@
 ## ![ALTOxml](https://avatars1.githubusercontent.com/u/5970566?v=3&s=60) &nbsp;ALTO XML schema
 This repository contains ALTO schema versions - drafts and final released ones.
 
-In the [issues](https://github.com/altoxml/schema/issues), all open issues and former discussions about changes to the ALTO standard can be found and tracked.
+All open issues and discussions about changes to the ALTO standard can be found and tracked in the [issues](https://github.com/altoxml/schema/issues) repository
 
 Latest official schema version: Version 4.0
-Primary http://www.loc.gov/standards/alto/v4/alto-4-0.xsd
-Alternate https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd
+Primary (http://www.loc.gov/standards/alto/v4/alto-4-0.xsd)
+Alternate (https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd)
 
-Summary of changes (details about changes and further documentation are in the repository "Documentation")
+Summary of changes
 
 * Changed schema version to 4.0
 * Changed namespace and targetNamespace to http://www.loc.gov/standards/alto/ns-v4#
