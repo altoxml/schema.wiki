@@ -4,14 +4,10 @@ This repository contains ALTO schema versions - drafts and final released ones.
 In the [issues](https://github.com/altoxml/schema/issues), all open issues and former discussions about changes to the ALTO standard can be found and tracked.
 
 Latest official schema version: Version 4.0
-This repository contains ALTO schema versions - draft and final released.
-
 Primary http://www.loc.gov/standards/alto/v4/alto-4-0.xsd
 Alternate https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd
 
 Summary of changes
-Leave a comment about v4.0 schema - Requires GitHub account
-A full overview of all previous schema versions can be found at: altoxml / documentation / wiki / Versions
 
 Details about changes and further documentation are in the repository "Documentation"
 This schema is available under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0 - "https://creativecommons.org/licenses/by-sa/4.0/" ). 
