@@ -3,9 +3,9 @@ This repository contains ALTO schema versions - drafts and final released ones.
 
 All open issues and discussions about changes to the ALTO standard can be found and tracked in the [issues](https://github.com/altoxml/schema/issues) repository
 
-Latest official schema version: Version 4.0.
-[Primary source](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd).
-[Alternate source](https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd).
+Latest official schema version is 4.0.<br>
+Primary source for the schema is (http://www.loc.gov/standards/alto/v4/alto-4-0.xsd)<br>
+Alternate source for the schema is (https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-0.xsd)<br>
 
 Summary of changes
 
@@ -19,6 +19,6 @@ Summary of changes
 * Add common vocabulary for "processingStep" comprising the "ContentGeneration", "ContentModification", "PreOperation", "PostOperation", "Other"
 * Fix for the element Shape. The Shape element can now only be used once within a PageSpace or a TextLine as it was intended.
 
-Details about the changes of the version and further documentation can be found in the repository
-[documentation](https://github.com/altoxml/documentation/wiki)
+Details about the changes of the version and further documentation can be found in the ALTO
+[documentation](https://github.com/altoxml/documentation/wiki) repository.
 
