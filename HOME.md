@@ -5,15 +5,15 @@ All open issues and discussions about changes to the ALTO standard can be found 
 
 
 Latest official schema version:  
-Version 4.1
-* Primary [http://www.loc.gov/standards/alto/v4/alto-4-1.xsd](http://www.loc.gov/standards/alto/v4/alto-4-1.xsd)  
-* Alternate [https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-1.xsd](https://cdn.rawgit.com/altoxml/schema/master/43/alto-4-1.xsd)  
-* [Summary of changes] (https://github.com/altoxml/documentation/wiki/v4.1-Changes)  
-* [Leave a comment about v4.1 schema] (https://github.com/altoxml/schema/issues/new) - Requires GitHub account
+Version 4.2
+* Primary [http://www.loc.gov/standards/alto/v4/alto-4-1.xsd](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd)  
+* Alternate [https://cdn.rawgit.com/altoxml/schema/master/v4/alto-4-2.xsd](https://cdn.rawgit.com/altoxml/schema/master/43/alto-4-2.xsd)  
+* [Summary of changes](https://github.com/altoxml/documentation/wiki/v4.2-Changes)  
+* [Leave a comment about v4.2 schema](https://github.com/altoxml/schema/issues/new) - Requires GitHub account
 
 
 A full overview of all previous schema versions can be found at:
-[altoxml / documentation / wiki / Versions](https://github.com/altoxml/documentation/wiki/Versions)
+[altoxml / documentation / wiki / Versions](https://github.com/altoxml/documentation/wiki)
 
 Details about the changes of the version and further documentation can be found in the repository
 ["Documentation"](https://github.com/altoxml/documentation/wiki)
